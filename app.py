@@ -19,7 +19,7 @@ from config import (
 # 1. PAGE CONFIG & URDU RTL STYLING
 # ---------------------------------------------------------
 st.set_page_config(
-    page_title="LiveStock AI — Punjab Cattle MVP",
+    page_title="Farm_Animal_AI Punjab Cattle MVP",
     page_icon="🐂",
     layout="wide",
 )
